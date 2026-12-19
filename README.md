@@ -60,3 +60,4 @@ I am broadening beyond individual projects by studying computer-science fundamen
 ## Contact
 
 For internships, research, or project collaboration: [samanyuahuja@gmail.com](mailto:samanyuahuja@gmail.com)
+ORCID: 0009-0002-5081-1154
